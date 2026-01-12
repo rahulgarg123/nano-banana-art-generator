@@ -77,3 +77,9 @@ python resize_images.py <input_dir> <output_dir>
 - `requirements.txt`: Python dependencies.
 - `input_images/`: Place your source images here.
 - `final/`: Recommended directory for final outputs.
+
+## Example
+
+| Input | Output |
+| :---: | :---: |
+| ![Input](example/input.jpg) | ![Output](example/output.jpg) |
