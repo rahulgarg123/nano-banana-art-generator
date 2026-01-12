@@ -1,0 +1,17 @@
+# Environments
+venv/
+env/
+.env
+
+# System
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Input/Output Directories
+input_images/
+final/
+gemini_outputs/
+test/
